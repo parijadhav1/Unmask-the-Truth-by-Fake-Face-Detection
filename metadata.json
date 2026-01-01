@@ -1,0 +1,7 @@
+{
+  "name": "PAN AI Deepfake Detector",
+  "description": "An advanced tool that leverages the Gemini API to analyze images and detect potential AI-generated deepfakes. Upload an image, and the AI will provide a verdict on its authenticity, complete with a confidence score and a brief analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
